@@ -1,0 +1,38 @@
+.field-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin: 24px 0 8px;
+  letter-spacing: 0.02em;
+}
+
+.text-input,
+.text-area {
+  width: 100%;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  padding: 12px 14px;
+  transition: border-color 0.15s ease;
+}
+
+.text-input:focus,
+.text-area:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.text-area {
+  resize: vertical;
+  line-height: 1.6;
+  font-family: var(--font-body);
+}
+
+.text-area::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+}

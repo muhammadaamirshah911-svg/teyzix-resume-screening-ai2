@@ -1,0 +1,27 @@
+Ayesha Khan
+ayesha.khan@email.com | +92-300-1234567
+linkedin.com/in/ayeshakhan | github.com/ayeshakhan
+
+SUMMARY
+AI Engineer with 3 years of experience building machine learning and NLP systems.
+Passionate about deploying production-grade AI solutions.
+
+SKILLS
+Python, TensorFlow, PyTorch, Scikit-learn, NLP, Pandas, NumPy, Flask, Docker, AWS, SQL, Git
+
+EDUCATION
+BS Computer Science, FAST-NUCES, 2023
+
+EXPERIENCE
+AI Engineer Intern - TechVision Labs (2023-2024)
+- Built an NLP pipeline for sentiment analysis using transformers, improving accuracy by 12%
+- Deployed machine learning models to AWS using Docker containers
+- Worked with Flask to build REST APIs for model inference, 3 years total professional exposure
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner
+TensorFlow Developer Certificate
+
+PROJECTS
+Resume Parser AI - built an NLP based information extraction tool using spaCy and regex
+Sentiment Analysis Dashboard - Flask + React app for real-time sentiment tracking

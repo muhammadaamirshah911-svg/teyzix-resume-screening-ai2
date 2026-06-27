@@ -1,0 +1,23 @@
+Bilal Ahmed
+bilal.ahmed99@gmail.com
+0321-9876543
+
+OBJECTIVE
+Frontend developer looking to transition into AI/ML roles.
+
+SKILLS
+JavaScript, React.js, HTML, CSS, Node.js, MongoDB, Git, Python
+
+EDUCATION
+BS Software Engineering, Virtual University of Pakistan, 2024
+
+EXPERIENCE
+Frontend Developer - PixelWorks (2024-Present)
+Built responsive web applications using React and Tailwind CSS, 1 years of experience
+
+PROJECTS
+Portfolio website using React
+E-commerce dashboard with Node.js backend
+
+CERTIFICATIONS
+Meta Front-End Developer Certificate
